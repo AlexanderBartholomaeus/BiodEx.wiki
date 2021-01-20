@@ -4,7 +4,7 @@
 
 [Users guide](https://github.com/AlexanderBartholomaeus/BiodEx/wiki/user_guide)
 
-  * [Load your data](https://github.com/AlexanderBartholomaeus/BiodEx/wiki/loading_data)
+  * [Load your data](https://github.com/AlexanderBartholomaeus/BiodEx/wiki/load_data)
   * [Perform ordination (e.g. NMDS)](https://github.com/AlexanderBartholomaeus/BiodEx/wiki/ordination)
   * [Specialist detection](https://github.com/AlexanderBartholomaeus/BiodEx/wiki/specialist)
 
